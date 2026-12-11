@@ -1,6 +1,7 @@
 <?php
 /**
  * Plugin Name: Universal Monetization & Billing
+ * Update URI: https://github.com/portallcomua/universal-monetization
  * Description: Універсальне ядро монетизації. Створюйте проекти, генеруйте код для вставки в будь-який плагін, додаток, розширення. Надає PHP+JS+REST API.
  * Version: 4.0.0
  * Author: Your Name
@@ -892,3 +893,5 @@ add_action( 'plugins_loaded', function () {
     new UM_Cron();
     new UM_Assets();
 } );
+require_once __DIR__ . '/ua-repo-updater.php';
+new UA_Repo_Updater( __FILE__, 'portallcomua/universal-monetization', 'universal-monetization', '4.0.0', 'universal-monetization.zip', 'Universal Monetization & Billing' );
